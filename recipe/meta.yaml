@@ -3,7 +3,7 @@
 
 package:
   name: r-ldbounds
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a98d8498e46fd814957e7d47a6bf3d27649885ed840c0753469f268b8942bda7
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
